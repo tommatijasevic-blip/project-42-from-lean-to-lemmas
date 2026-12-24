@@ -1,0 +1,180 @@
+Project 42 — From Lean to Lemmas, version 42.2: license
+
+In short:
+- The project's original written work in this release is licensed under the
+  Creative Commons Attribution 4.0 International License (CC BY 4.0), to the
+  extent that the editor holds the rights in it. Anyone may share and adapt it,
+  for any purpose, with credit.
+- The project's software (its build scripts, checks and other code) remains
+  dedicated to the public domain under CC0 1.0 Universal.
+- Material taken from the Lean source keeps that source's Apache License 2.0,
+  and material by other authors keeps its own terms.
+- Earlier versions keep the licenses under which they were issued. Nothing in
+  this file revokes or narrows a permission already granted.
+
+1. Original written work: CC BY 4.0
+
+   To the extent that he holds the necessary rights, the editor, Tomislav R.
+   Matijasevic, licenses the original exposition and editorial material of
+   version 42.2 under the Creative Commons Attribution 4.0 International
+   License. This covers:
+   - the paper "From Lean to Lemmas: A Human-Readable Reconstruction of
+     Alpöge's Proof of GRH for Dirichlet L-Functions", in all its editions,
+     with its source, and its six translations (Serbian Cyrillic, Serbian
+     Latin, Russian, Spanish, German and French), with their recreated
+     sources and the record of their provenance (paper/source/translations/);
+   - the editor's personal note, "A Personal Note from the Editor" (PDF and
+     plain text);
+   - its two supplements (Supplement A, the supporting arguments, and
+     Supplement B, the source concordance), with their sources, modules and
+     registers;
+   - Research Notes 46, 47, 48 and 49;
+   - the guide and indexes of Supplement C, the classical proof library
+     (supplement-C/README.md, TASKS.tsv and LIBRARY_INDEX.tsv), the delta
+     ledger of version 42.1 (DELTA_LEDGER.md and DELTA_LEDGER_PRODUCERS.tsv),
+     the delta and verification ledgers of version 42.2
+     (DELTA_LEDGER_42.2.md and VERIFICATION_LEDGER_42.2.md), and the ledger of
+     its final build (FINAL_BUILD_LEDGER_42.2.md);
+   - Supplement D, the catalog of independent derivations and cross-checks
+     (supplement-D/README.md and supplement-D/CATALOG.tsv);
+   - the written parts of Supplement E, the round-trip formal-verification
+     experiment: supplement-E/README.md, supplement-E/ROUNDTRIP_FINDINGS.md,
+     with the editor's invitation to the mathematical community, and
+     supplement-E/EDITORIAL_RECORD.md;
+   - the documentation of the laboratory in tools/lab/: its README.md, and the
+     documentation and example output of the Whiteboard Lab 1.1 in
+     tools/lab/whiteboard_lab_1.1/, as that lab's LICENSE.md states;
+   - the editor's whiteboards in whiteboards/, and the research notes and
+     whiteboards that the editor prepared with GPT, kept in
+     archive/09_Exceptional_Primes_And_Whiteboards/Research_Notes_And_Whiteboards/;
+   - the readback of version 42-RC7 and the comparative review that GPT
+     prepared for the editor, kept in
+     archive/09_Exceptional_Primes_And_Whiteboards/Reviews/, and the reviews
+     of the first build of version 42.0 prepared for the editor, kept in
+     archive/10_Version_42.0_Release/Reviews_Of_The_First_Build/, and the
+     post-release review and revision-drift audit of version 42.0 prepared for
+     the editor, kept in archive/10_Version_42.0_Release/Post_Release_Review/
+     and archive/10_Version_42.0_Release/Revision_Drift_Audit/, and the
+     editor's final instructions for version 42.1, kept in
+     archive/10_Version_42.0_Release/Final_Corrections_42.2/, and his final
+     release instructions for version 42.2, with the translations as he
+     supplied them, kept in
+     archive/10_Version_42.0_Release/Final_Release_Build_42.2/, and his final
+     instructions for the supporting evidence of version 42.2, with the two
+     files of Supplement E that its final build supplements, as received, kept
+     in archive/10_Version_42.0_Release/Supporting_Evidence_42.2/;
+   - the package's documentation: README.md, BUILD.md, CHANGES.md,
+     REVIEW_LEDGER.md, REVIEWING.md, CITATION.cff and the README files of
+     whiteboards/ and archive/.
+
+   You may share and adapt this material, for any purpose, including
+   commercially, provided that you give appropriate credit, provide a link to
+   the license and indicate if changes were made, as the license sets out.
+
+   The full legal code is in LICENSES/CC-BY-4.0.txt and at
+   https://creativecommons.org/licenses/by/4.0/legalcode
+
+   Suggested credit:
+   Tomislav R. Matijasevic (editor), From Lean to Lemmas: A Human-Readable
+   Reconstruction of Alpöge's Proof of GRH for Dirichlet L-Functions,
+   Project 42, version 42.2, 2026. Licensed under CC BY 4.0,
+   https://creativecommons.org/licenses/by/4.0/
+   The proof it reconstructs is Levent Alpöge's work with Claude. The formal
+   version it follows is by Luke Sernau and colleagues at Anthropic, with
+   Claude.
+
+   The license applies only to material in which the editor holds rights.
+   Material that is not his to license, or that copyright does not protect,
+   is not licensed by this section; sections 3 to 6 describe the material in
+   this package that has other owners or terms.
+
+2. Software: CC0 1.0 Universal
+
+   To the extent possible under law, the editor, Tomislav R. Matijasevic, has
+   waived all copyright and related or neighboring rights to the project's
+   software in this package, as far as he holds those rights: the build
+   scripts, the release checks, the laboratory in tools/lab/ (its scripts,
+   its interactive page and the code of the Whiteboard Lab 1.1), the Lean
+   modules, check.sh and SOURCE_MAP.tsv of Supplement E,
+   supplement-D/check_examples.py and the other scripts. You may copy, modify
+   and use it, for any purpose, without asking permission.
+
+   Supplement E's Lean modules are new: they import Mathlib by name and quote
+   no text of the grh-lean source. Lean and Mathlib are not included; they are
+   third-party software under the Apache License 2.0, obtained separately. The
+   logs in supplement-E/logs/ are machine output of Lean and Mathlib, kept as
+   records of the experiment.
+
+   The full legal code is in LICENSES/CC0-1.0.txt and at
+   https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+3. Earlier versions and the archive
+
+   Earlier versions of the project, including those kept in archive/ and the
+   earlier Research Notes 42 to 45, keep the licenses under which they were
+   issued. The project's material in the versions before 42-RC6 was dedicated
+   to the public domain under CC0 1.0, as their own LICENSE files say. This
+   release does not withdraw or narrow any permission granted under those
+   dedications. Version 42-RC6, kept in
+   archive/08_Final_Editorial_Adjustments/Release_Package_As_Delivered/,
+   licensed its original written work, Research Note 46 included, under
+   CC BY 4.0 and kept its software under CC0 1.0; those grants stand, and so
+   do the same grants of version 42-RC7, kept in
+   archive/09_Exceptional_Primes_And_Whiteboards/Release_Package_As_Delivered/.
+   Text that this release shares with an earlier version therefore remains
+   available, from that version, on that version's terms. In particular, the
+   selected task results that Supplement C reproduces unchanged belong to the
+   task pack of the versions before 42-RC6, kept in
+   archive/01_Readable_Proof_Development/Task_Pack/, and keep the CC0 1.0
+   dedication of those versions; where they quote or closely translate the
+   Lean source, section 4 applies. Versions 42.0 and 42.1, recorded in
+   archive/10_Version_42.0_Release/, keep the grants of this license.
+
+4. Material from the Lean source: Apache License 2.0
+
+   The package reconstructs lsernau/grh-lean at commit
+   72fead102f663d5c7a407964a13dc0cf9d977207, copyright 2026 Anthropic, PBC, under
+   the Apache License, Version 2.0. It does not include the source files. Where it
+   quotes the source's text (declaration names, statements, docstrings or short
+   excerpts of code) or translates that text closely, that material remains under
+   the Apache License 2.0. Its full text is in LICENSES/Apache-2.0.txt, and the
+   source's NOTICE file is in LICENSES/NOTICE-grh-lean.txt. The paper and the
+   research notes describe how the material was translated and changed. The
+   package redistributes no source file of the formal proof. For the material
+   it quotes or translates it gives a copy of the Apache License 2.0 and of
+   the source's NOTICE file, keeps the source's copyright and attribution
+   notices, and states that the material was changed, as section 4 of that
+   license asks. The LaTeX source ZIP of the paper carries this file,
+   LICENSES/CC-BY-4.0.txt, LICENSES/Apache-2.0.txt and
+   LICENSES/NOTICE-grh-lean.txt.
+
+5. Material by other authors
+
+   Some files reproduce, unchanged, material that other people published. The
+   chief example is the record of Carlos Toledo's open audit of the grh-lean
+   release (run tzj3kmtfk6flzc, https://carlostoledo.co/grh-lean/): the files in
+   archive/01_Readable_Proof_Development/Provenance_Records/intake_2026-12-11_external_lean_evidence/evidence/
+   and in
+   archive/01_Readable_Proof_Development/Provenance_Records/intake_2026-12-11_external_lean_evidence/full_run_tzj3kmtfk6flzc/tzj3kmtfk6flzc/,
+   taken from the repository github.com/carlostoledo1891/cert-machine. Toledo
+   published that repository under the MIT License; his notice, copied unchanged
+   from the repository at the snapshot used (ee1ee0e), is in
+   LICENSES/MIT-cert-machine.txt and applies to those files. Such material keeps
+   the terms under which its authors published it and is not covered by
+   sections 1 and 2. The license texts in LICENSES/ belong to their authors.
+
+6. Third-party quotations
+
+   Short quotations from published papers, books and other third-party works are
+   included for citation and comment. They remain subject to their respective
+   rights and applicable exceptions and are not covered by sections 1 and 2.
+
+7. Names
+
+   These licenses grant no rights in trademarks. Lean, Mathlib, Claude, GPT, Grok
+   and Gemini are names of their owners' products.
+
+8. No warranty
+
+   The material is provided as it is, without warranty of any kind, as the
+   CC BY 4.0 legal code, the CC0 legal code and the Apache License each state.

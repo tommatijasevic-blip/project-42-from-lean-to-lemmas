@@ -1,0 +1,65 @@
+cff-version: 1.2.0
+message: >-
+  If you use or discuss this work, please cite it as below. Version 42.2 ·
+  First edition · Open for expert review: the first edition, corrected after
+  its post-release review and the editor's final instructions.
+title: >-
+  From Lean to Lemmas: A Human-Readable Reconstruction of Alpöge's Proof of
+  GRH for Dirichlet L-Functions
+authors:
+  - given-names: Tomislav R.
+    family-names: Matijasevic
+version: "42.2"
+date-released: "2026-12-23"
+license: CC-BY-4.0
+abstract: >-
+  A human-readable reconstruction of the formally verified proof, by Levent
+  Alpöge with Claude, of the Generalized Riemann Hypothesis for Dirichlet
+  L-functions. It follows the shorter Lean version by Luke Sernau and
+  colleagues at Anthropic, produced with Claude. The written account is
+  conditional on the open items listed in §9 of the paper; it is not an
+  independently completed or specialist-certified proof. Project 42, first
+  edition, open for expert review.
+keywords:
+  - Riemann Hypothesis
+  - Generalized Riemann Hypothesis
+  - Dirichlet L-functions
+  - Lean
+  - formal verification
+  - theta lifts
+references:
+  - type: software
+    title: grh-lean
+    authors:
+      - given-names: Luke
+        family-names: Sernau
+      - name: Anthropic, PBC
+    repository-code: "https://github.com/lsernau/grh-lean"
+    commit: 72fead102f663d5c7a407964a13dc0cf9d977207
+    license: Apache-2.0
+    notes: >-
+      The shorter formal version, by Luke Sernau and colleagues at Anthropic
+      with Claude, of the proof by Levent Alpöge with Claude. Copyright 2026
+      Anthropic, PBC.
+preferred-citation:
+  type: report
+  title: >-
+    From Lean to Lemmas: A Human-Readable Reconstruction of Alpöge's Proof of
+    GRH for Dirichlet L-Functions
+  authors:
+    - name: Project 42
+  editors:
+    - given-names: Tomislav R.
+      family-names: Matijasevic
+  version: "42.2"
+  year: 2026
+  month: 12
+  license: CC-BY-4.0
+  notes: >-
+    Version 42.2 · First edition · Open for expert review, 23 December 2026.
+    The paper, in English and in six AI-assisted translations (the English
+    edition is authoritative), Supplement A (supporting arguments) and
+    Supplement B (source concordance); the research package adds Supplement C,
+    the classical proof library, Supplement D (independent derivations and
+    cross-checks), Supplement E (a round-trip formal-verification experiment)
+    and a laboratory.
