@@ -13,7 +13,7 @@ This project seeks to make a formally verified mathematical argument accessible 
 
 The frozen edition contains an English paper and six AI-assisted translations. The Readers ZIP includes the paper, Supporting Arguments (Supplement A), Source Concordance (Supplement B), whiteboards, and the editor’s personal note. The Research ZIP also includes the 104-task classical proof library, Supplement D (independent derivations and cross-checks), Supplement E (round-trip formal verification) and the mathematical laboratory.
 
-**Permanent research record:** DOI pending until publication. Replace this line with the verified Zenodo DOI after deposit. The final edition is identified by version 42.2 and the exact hashes in SHA256SUMS.txt.
+**Permanent research record:** [10.5281/zenodo.25588511](https://doi.org/10.5281/zenodo.25588511). The final edition is identified by version 42.2 and the exact hashes in SHA256SUMS.txt.
 
 ## Contribute
 
@@ -21,4 +21,5 @@ See [CONTACT.md](CONTACT.md) for the review template. Report one issue at a time
 
 ## Attribution and license
 
-The original mathematical proof is Alpöge’s with Claude. This reconstruction was developed with extensive AI assistance (Claude, GPT, Grok, Gemini) under the editor’s direction. No priority claim or human specialist certification is made. See the included LICENSE, LICENSES/ and CITATION.cff for licensing, provenance and citation details. Original written work is CC BY 4.0 to the extent rights are held; project software is CC0; third-party terms remain intact.
+The original mathematical proof is Alpöge’s with Claude. This reconstruction was developed with extensive AI assistance (Claude, GPT, Grok, Gemini) under the editor’s direction. No priority claim or human specialist certification is made. See the repository LICENSE and CITATION.cff, and the LICENSES/ directory in each release archive, for licensing, provenance and citation details. Original written work is CC BY 4.0 to the extent rights are held; project software is CC0; third-party terms remain intact.
+
